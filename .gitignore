@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Secrets and local config (keep your copy — not pushed to GitHub)
+.env
+.env.local
+taxonomy.yaml
+taxonomy.learned.yaml
+
+# Runtime logs
+move_log.jsonl
+*.jsonl
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*~

@@ -1,0 +1,7 @@
+pdfplumber
+python-docx
+Pillow
+pytesseract
+pillow-heif
+anthropic
+pyyaml
